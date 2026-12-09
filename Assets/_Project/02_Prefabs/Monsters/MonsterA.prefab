@@ -166,7 +166,7 @@ MonoBehaviour:
   hurtBoxOffset: {x: 0.02, y: 0.9}
   attackBoxSize: {x: 1.43, y: 2.25}
   attackBoxOffset: {x: -0.82, y: 1.12}
-  hpDisplayHeightOverride: 2
+  hpDisplayHeightOverride: 2.26
   idleFrames:
   - {fileID: 21300000, guid: e4456af0740e17545b0a83fdfc813c2a, type: 3}
   - {fileID: 21300000, guid: 7734f0bc23d7f5643bf3d47ace387911, type: 3}
